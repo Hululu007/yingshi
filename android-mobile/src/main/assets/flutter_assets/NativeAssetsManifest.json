@@ -1,0 +1,1 @@
+{"format-version":[1,0,0],"native-assets":{"android_arm":{"package:hive_ce_flutter/src/zlib/zlib.dart":["system","libz.so"]},"android_arm64":{"package:hive_ce_flutter/src/zlib/zlib.dart":["system","libz.so"]},"android_x64":{"package:hive_ce_flutter/src/zlib/zlib.dart":["system","libz.so"]}}}

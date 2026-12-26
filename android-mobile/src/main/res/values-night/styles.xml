@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <!-- 系统深色模式下的 Flutter 宿主窗口；Dart 运行时会按 App 主题重新着色状态栏，
+       这里只保证启动窗口不刺眼、且系统黑纱关闭，避免纯黑状态栏。 -->
+  <style name="NovelFlutterTheme" parent="android:style/Theme.Black.NoTitleBar">
+    <item name="android:windowBackground">@color/window_background</item>
+    <item name="android:windowNoTitle">true</item>
+    <item name="android:windowIsFloating">false</item>
+    <item name="android:windowMinWidthMajor">0dp</item>
+    <item name="android:windowMinWidthMinor">0dp</item>
+    <item name="android:windowContentOverlay">@null</item>
+    <item name="android:windowDrawsSystemBarBackgrounds">true</item>
+    <item name="android:statusBarColor">@android:color/transparent</item>
+    <item name="android:navigationBarColor">@android:color/transparent</item>
+    <item name="android:windowTranslucentStatus">false</item>
+    <item name="android:windowLightStatusBar">false</item>
+    <item name="android:enforceStatusBarContrast">false</item>
+    <item name="android:enforceNavigationBarContrast">false</item>
+  </style>
+</resources>

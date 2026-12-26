@@ -1,0 +1,58 @@
+<resources>
+  <color name="window_background">#0A0B0E</color>
+  <style name="AppTheme" parent="android:style/Theme.Material.NoActionBar">
+    <item name="android:fontFamily">sans</item>
+    <item name="android:colorAccent">#007AFF</item>
+    <item name="android:windowActionModeOverlay">true</item>
+    <item name="android:windowNoTitle">true</item>
+    <item name="android:statusBarColor">@android:color/transparent</item>
+    <item name="android:navigationBarColor">@android:color/transparent</item>
+    <item name="android:windowBackground">@color/window_background</item>
+    <item name="android:windowLightStatusBar">false</item>
+    <item name="android:alertDialogTheme">@style/MarcoAlertDialogTheme</item>
+    <item name="android:dialogTheme">@style/MarcoAlertDialogTheme</item>
+  </style>
+
+  <!-- novel-sound-master Flutter 引擎宿主主题。
+       对齐 novel 原版 NormalTheme：Dart 端 AnnotatedRegion<SystemUiOverlayStyle>
+       按页面主题设置 statusBarColor / statusBarIconBrightness，这里必须关闭
+       Android 10+ 的 enforceStatusBarContrast，否则透明/浅色状态栏被系统叠黑纱，
+       阅读/短剧/书架/我的/设置一律显示成纯黑。父主题不能用 *.Fullscreen，
+       否则 Flutter 的状态栏着色请求同样会被吞掉。 -->
+  <style name="NovelFlutterTheme" parent="android:style/Theme.Light.NoTitleBar">
+    <!-- 短剧视频流用透明状态栏；若系统没有把 Flutter 画面铺到状态栏下，
+         透明条会透出窗口背景。窗口背景改深色，避免出现割裂的白条。
+         其他页面仍由 Dart 的 AnnotatedRegion 下发不透明画布色。 -->
+    <item name="android:windowBackground">@color/window_background</item>
+    <item name="android:windowNoTitle">true</item>
+    <item name="android:windowIsFloating">false</item>
+    <item name="android:windowMinWidthMajor">0dp</item>
+    <item name="android:windowMinWidthMinor">0dp</item>
+    <item name="android:windowContentOverlay">@null</item>
+    <!-- 关键：必须有 FLAG_DRAWS_SYSTEM_BAR_BACKGROUNDS，否则 Android 10+ 上
+         Flutter 通过 SystemChrome 设置的 statusBarColor 会被系统忽略并显示黑条。
+         statusBarColor 设为透明，让 Dart 的 AnnotatedRegion 颜色/阅读护眼色
+         直接铺到状态栏下面；图标亮度同样交给 Dart 控制。 -->
+    <item name="android:windowDrawsSystemBarBackgrounds">true</item>
+    <item name="android:statusBarColor">@android:color/transparent</item>
+    <item name="android:navigationBarColor">@android:color/transparent</item>
+    <item name="android:windowTranslucentStatus">false</item>
+    <item name="android:windowLightStatusBar">true</item>
+    <item name="android:enforceStatusBarContrast">false</item>
+    <item name="android:enforceNavigationBarContrast">false</item>
+  </style>
+
+  <style name="MarcoAlertDialogTheme" parent="android:style/Theme.Material.Dialog.Alert">
+    <item name="android:windowBackground">@android:color/transparent</item>
+    <item name="android:windowContentOverlay">@null</item>
+    <item name="android:windowMinWidthMajor">0dp</item>
+    <item name="android:windowMinWidthMinor">0dp</item>
+    <item name="android:colorBackground">#15171E</item>
+    <item name="android:colorPrimary">#007AFF</item>
+    <item name="android:colorAccent">#007AFF</item>
+    <item name="android:textColorPrimary">#F3F5F9</item>
+    <item name="android:textColorSecondary">#949BA8</item>
+    <item name="android:windowIsFloating">true</item>
+    <item name="android:backgroundDimEnabled">true</item>
+  </style>
+</resources>
