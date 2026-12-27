@@ -1,4 +1,4 @@
-# 影音视界 · yysj
+# 影音视界手机版
 
 <p align="center">
   <img src="screenshots/yingshi-logo.webp" width="136" alt="影音视界图标" />
@@ -18,6 +18,8 @@
 
 
 ## 界面预览
+
+<p align="center"><img src="screenshots/yingshi-tray.png" alt="影音视界托盘" width="92%" /></p>
 
 <p align="center"><img src="screenshots/yingshijie-mobile-1.webp" alt="影音视界 · 手机版界面预览（一）" width="92%" /></p>
 
