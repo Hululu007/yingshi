@@ -1,7 +1,7 @@
 # 影音视界 · yysj
 
 <p align="center">
-  <img src="assets/images/app_logo.webp" width="108" alt="影音视界图标" />
+  <img src="screenshots/yingshi-logo.webp" width="136" alt="影音视界图标" />
 </p>
 
 <p align="center"><b>小说 / 短剧 / 漫剧 / 漫画 / 听书 —— 五位一体的聚合阅读与视听客户端</b><br><sub>Flutter 3 + Rust 原生内核 · 液态玻璃 UI · 本地 API 服务</sub></p>
