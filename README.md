@@ -16,6 +16,14 @@
 
 > 本仓库是**影音视界**主源码工程（Flutter 包名 `fqapp`、根组件 `FqApp`，Android 包名 `yysj.ooook.cn`），定位为「小说 / 短剧 / 漫剧 / 漫画 / 听书聚合客户端」。它以 **Flutter + Riverpod** 构建跨平台触控与桌面界面，以 **Rust（`fqapi_core`）** 承担接口调度、签名加密与网络上游解析，并内嵌 **C 原生加解密与音频时伸缩核心**，同时收纳了 `android-mobile`、`android-tv`、`lite`、`macos`、`ios`、`tvos` 等独立演进的原生端工程。
 
+
+## 界面预览
+
+<p align="center"><img src="screenshots/yingshijie-mobile-1.webp" alt="影音视界 · 手机版界面预览（一）" width="92%" /></p>
+
+<p align="center"><img src="screenshots/yingshijie-mobile-2.webp" alt="影音视界 · 手机版界面预览（二）" width="92%" /></p>
+
+
 ---
 
 ## 五大内容形态与核心体验
